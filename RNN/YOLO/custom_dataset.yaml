@@ -1,0 +1,6 @@
+train: /Users/safna/Desktop/Study Materials/DS Techolas/Deep Learning/RNN/YOLO/train
+val: /Users/safna/Desktop/Study Materials/DS Techolas/Deep Learning/RNN/YOLO/val
+
+nc: 1
+
+names: ["Uvula"]
